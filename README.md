@@ -88,6 +88,24 @@ Internet weiterläuft – und was du gegen den Rest tun kannst.
 
 ---
 
+### <img src="assets/threadflow-logo.svg" width="28" align="top" alt=""> [ThreadFlow](https://github.com/Schnuecks/threadflow) <img src="https://img.shields.io/badge/stabil-2E7D32" alt="stabil">
+
+**Dein Thread-Netz in 3D – und was damit los ist.** ThreadFlow zeigt alle Router, Border Router
+und Endgeräte deines Thread-Netzes als lebendigen 3D-Graphen mit Verbindungsqualität, Signalstärke
+und Datenfluss – und sagt dir verständlich, was nicht stimmt und was du dagegen tun kannst.
+
+- **Live-3D-Netz** in Ebenen, Explosionsansicht, Fokusmodus und Was-wäre-wenn-Simulation
+- **Diagnose mit Gesundheitswert**, 24-Stunden-Verlauf, Vorher-nachher-Vergleich und Kanalspektrum
+- **Geräte und Controller (Fabrics) verwalten**, neue Geräte per Code oder QR-Scan koppeln, Gerätetausch automatisch erkannt
+- **Home Assistant** (Namen, Räume, MQTT-Discovery) und Benachrichtigungen per Pushover, ntfy oder Webhook. Mehr auf [schnuecks.dev](https://schnuecks.dev/de/threadflow/)
+
+<p>
+  <a href="https://github.com/Schnuecks/threadflow"><img src="assets/threadflow-mesh.png" width="49%" alt="ThreadFlow zeigt ein Thread-Netz in 3D"></a>
+  <a href="https://github.com/Schnuecks/threadflow"><img src="assets/threadflow-diagnosis.png" width="49%" alt="ThreadFlow-Diagnose mit Gesundheitswert und Befunden"></a>
+</p>
+
+---
+
 ### <img src="assets/mailreports-logo.svg" width="28" align="top" alt=""> [mailreports](https://github.com/Schnuecks/mailreports) <img src="https://img.shields.io/badge/stabil-2E7D32" alt="stabil">
 
 **DMARC- und TLS-Berichte im Klartext.** mailreports holt die täglichen DMARC- und
@@ -103,28 +121,6 @@ statt XML und Fehlercodes.
 <p>
   <a href="https://github.com/Schnuecks/mailreports"><img src="assets/mailreports-overview.png" width="49%" alt="mailreports-Übersicht mit der DMARC-Bestehensquote zweier Domains"></a>
   <a href="https://github.com/Schnuecks/mailreports"><img src="assets/mailreports-report.png" width="49%" alt="mailreports erklärt einen DMARC-Bericht Eintrag für Eintrag"></a>
-</p>
-
----
-
-### <img src="assets/rdapi-logo.svg" width="28" align="top" alt=""> [RDAPI](https://github.com/Schnuecks/rdapi) <img src="https://img.shields.io/badge/%C3%B6ffentliche_Beta-E4572E" alt="öffentliche Beta">
-
-**Ein schlanker, selbstgehosteter API-Server für die RustDesk-App.** RDAPI ergänzt deinen
-eigenen ID- und Relay-Server um das, was ein Haushalt oder ein kleines Team braucht: Anmeldung
-in der App, ein Adressbuch, das dir auf jedes Gerät folgt, eine Geräteliste und einen Verlauf
-eingehender Verbindungen.
-
-- **Adressbuch** pro Benutzer mit Tags, auf allen deinen Geräten gleich
-- **Geräteliste** mit Online-Status und **Verbindungsverlauf**: wer sich wann und wie lange verbunden hat
-- Zwei-Faktor-Anmeldung, **Passkeys** und **Single Sign-on** über OpenID Connect
-- Weboberfläche in sechs Sprachen, tägliche Sicherungen, ein Container mit einer SQLite-Datei
-
-Öffentliche Beta: Alles funktioniert, aber eine angemeldete App kann sich erst verbinden, wenn
-RustDesk die Korrektur für seinen ID-Server veröffentlicht. Mehr auf [schnuecks.dev](https://schnuecks.dev/de/rdapi/).
-
-<p>
-  <a href="https://github.com/Schnuecks/rdapi"><img src="assets/rdapi-devices.png" width="49%" alt="RDAPI-Geräteliste in der Weboberfläche"></a>
-  <a href="https://github.com/Schnuecks/rdapi"><img src="assets/rdapi-history.png" width="49%" alt="RDAPI-Verbindungsverlauf"></a>
 </p>
 
 ---
@@ -178,8 +174,7 @@ not build it at all. That's why every project runs its test suite, a container
 scan (Trivy) and Dependabot on each change; the web apps are also scanned with OWASP ZAP.
 Before going public, each project gets a security review: findings are reproduced with a test,
 fixed, and the fix is checked again – you can follow it in the changelogs. Found something?
-Every repository has a [security policy](https://github.com/Schnuecks/rdapi/security/policy)
-for reporting it privately.
+Every repository has a security policy for reporting it privately.
 
 If my projects are useful to you, you can buy me a coffee ☕ on Ko-fi
 
@@ -243,6 +238,24 @@ and shows what keeps running when the internet is gone – and what you can do a
 
 ---
 
+### <img src="assets/threadflow-logo.svg" width="28" align="top" alt=""> [ThreadFlow](https://github.com/Schnuecks/threadflow) <img src="https://img.shields.io/badge/stable-2E7D32" alt="stable">
+
+**Your Thread network in 3D – and what is wrong with it.** ThreadFlow shows every router, border
+router and end device of your Thread mesh as a live 3D graph with link quality, signal strength
+and data flow – and tells you in plain language what is wrong and what to do about it.
+
+- **Live 3D mesh** in layers, explode view, focus mode and what-if failure simulation
+- **Diagnosis with health score**, 24-hour history, before/after comparisons and channel spectrum
+- **Manage devices and controllers (fabrics)**, pair via setup code or QR scan, automatic device swap recognition
+- **Home Assistant** (names, rooms, MQTT discovery) and notifications via Pushover, ntfy or webhook. More at [schnuecks.dev](https://schnuecks.dev/threadflow/)
+
+<p>
+  <a href="https://github.com/Schnuecks/threadflow"><img src="assets/threadflow-mesh.png" width="49%" alt="ThreadFlow showing a Thread mesh in 3D"></a>
+  <a href="https://github.com/Schnuecks/threadflow"><img src="assets/threadflow-diagnosis.png" width="49%" alt="ThreadFlow diagnosis panel with health score and findings"></a>
+</p>
+
+---
+
 ### <img src="assets/mailreports-logo.svg" width="28" align="top" alt=""> [mailreports](https://github.com/Schnuecks/mailreports) <img src="https://img.shields.io/badge/stable-2E7D32" alt="stable">
 
 **DMARC and TLS reports in plain words.** mailreports fetches the daily DMARC and SMTP TLS
@@ -258,27 +271,6 @@ result codes.
 <p>
   <a href="https://github.com/Schnuecks/mailreports"><img src="assets/mailreports-overview.png" width="49%" alt="mailreports overview with the DMARC pass rate of two domains"></a>
   <a href="https://github.com/Schnuecks/mailreports"><img src="assets/mailreports-report.png" width="49%" alt="mailreports explaining a DMARC report record by record"></a>
-</p>
-
----
-
-### <img src="assets/rdapi-logo.svg" width="28" align="top" alt=""> [RDAPI](https://github.com/Schnuecks/rdapi) <img src="https://img.shields.io/badge/public_beta-E4572E" alt="public beta">
-
-**A lean self-hosted API server for the RustDesk app.** RDAPI adds what a household or a
-small team needs on top of your own ID and relay server: signing in to the app, an address
-book that follows you to every device, a device list and a history of incoming connections.
-
-- **Address book** per user with tags, synchronised between all your devices
-- **Device list** with online status and a **connection history**: who connected when and for how long
-- Two-factor sign-in, **passkeys** and **single sign-on** via OpenID Connect
-- Web interface in six languages, daily backups, one container with one SQLite file
-
-Public beta: everything works, but a signed-in app can only connect once RustDesk releases
-its ID server fix. More at [schnuecks.dev](https://schnuecks.dev/rdapi/).
-
-<p>
-  <a href="https://github.com/Schnuecks/rdapi"><img src="assets/rdapi-devices.png" width="49%" alt="RDAPI device list in the web interface"></a>
-  <a href="https://github.com/Schnuecks/rdapi"><img src="assets/rdapi-history.png" width="49%" alt="RDAPI connection history"></a>
 </p>
 
 ---

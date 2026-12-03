@@ -128,10 +128,11 @@ statt XML und Fehlercodes.
 ### <img src="assets/print-roulette-logo.svg" width="28" align="top" alt=""> [Print Roulette](https://github.com/Schnuecks/print-roulette) <img src="https://img.shields.io/badge/stabil-2E7D32" alt="stabil">
 
 **Am Rad drehen und einen zufälligen 3D-Druck entdecken.** Print Roulette wählt ein Modell von
-MakerWorld, Printables, Cults3D oder Thingiverse und verlinkt direkt auf dessen Seite – für die
-Abende, an denen du etwas drucken willst, aber nicht weißt, was.
+MakerWorld, Printables, Cults3D, Thingiverse oder MyMiniFactory und verlinkt direkt auf dessen
+Seite – für die Abende, an denen du etwas drucken willst, aber nicht weißt, was.
 
 - **Glücksrad** in den Farben der Plattformen: für eine zufällige Plattform drehen oder direkt auf einer würfeln
+- **Spezialfelder:** Jackpot, Joker, Niete und druckbare Modelle der NASA, abschaltbar
 - **Vorschaubild, Titel und Ersteller**, Filter für kostenlose Modelle und gegen NSFW-Inhalte
 - **Keine Datenbank, keine Anmeldung, kein Tracking**, sechs Sprachen, helles und dunkles Design
 - Ein kleiner Container ohne Abhängigkeiten außer der Python-Standardbibliothek
@@ -278,10 +279,11 @@ result codes.
 ### <img src="assets/print-roulette-logo.svg" width="28" align="top" alt=""> [Print Roulette](https://github.com/Schnuecks/print-roulette) <img src="https://img.shields.io/badge/stable-2E7D32" alt="stable">
 
 **Spin the wheel and discover a random 3D print.** Print Roulette picks a model from
-MakerWorld, Printables, Cults3D or Thingiverse and links straight to its page, for the
+MakerWorld, Printables, Cults3D, Thingiverse or MyMiniFactory and links straight to its page, for the
 evenings when you want to print something but don't know what.
 
 - **Prize wheel** in the platform colours: spin for a random platform or roll on one directly
+- **Special fields:** jackpot, joker, blank and printable models from NASA, can be switched off
 - **Preview image, title and creator**, filters for free models and for hiding NSFW content
 - **No database, no login, no tracking**, six languages, light and dark mode
 - A small container with no dependencies beyond the Python standard library

@@ -139,8 +139,14 @@ Seite – für die Abende, an denen du etwas drucken willst, aber nicht weißt, 
 
 <p>
   <a href="https://github.com/Schnuecks/print-roulette"><img src="assets/print-roulette-desktop.png" width="64%" alt="Print Roulette mit Glücksrad, Ergebnis und Verlauf"></a>
+</p>
+
+<details>
+<summary>Handy-Ansicht anzeigen</summary>
+<p>
   <a href="https://github.com/Schnuecks/print-roulette"><img src="assets/print-roulette-mobile.png" width="31%" alt="Print Roulette auf dem Handy im hellen Design"></a>
 </p>
+</details>
 
 ---
 
@@ -290,8 +296,14 @@ evenings when you want to print something but don't know what.
 
 <p>
   <a href="https://github.com/Schnuecks/print-roulette"><img src="assets/print-roulette-desktop.png" width="64%" alt="Print Roulette with the prize wheel, a result and the history"></a>
+</p>
+
+<details>
+<summary>Show phone view</summary>
+<p>
   <a href="https://github.com/Schnuecks/print-roulette"><img src="assets/print-roulette-mobile.png" width="31%" alt="Print Roulette on a phone in light mode"></a>
 </p>
+</details>
 
 ---
 

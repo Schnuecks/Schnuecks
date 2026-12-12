@@ -5,12 +5,13 @@
 
 <br>
 
-**Hallo, ich bin Schnuecks!** 3D-Druck-Fan und Homelab-Bastler aus Deutschland. Ich baue kleine selbstgehostete Werkzeuge
-für mein eigenes Setup und teile sie, wenn sie auch anderen helfen können.
+**Hallo, ich bin Schnuecks!** 3D-Druck-Fan und Homelab-Bastler aus Deutschland. Ich baue kleine
+selbstgehostete Werkzeuge und Open-Source-Projekte für mein eigenes Setup und teile sie, wenn sie
+auch anderen helfen können.
 
 - 🖨️ **3D-Druck** mit einem Bambu Lab P2S und einem Prusa Mini+
-- 🏠 **Homelab & Self-Hosting**: eigene Dienste zuhause, in Docker
-- 🐍 Meistens **Python** und **Rust**, dazu etwas Shell
+- 🏠 **Homelab, Home Assistant & ESP32**: eigene Dienste in Docker, HA-Integrationen und kleine Hardware-Projekte
+- 🐍 Meistens **Python**, **Rust** und **TypeScript**, dazu etwas Shell
 - 🌐 Alle Projekte auf einen Blick: **[schnuecks.dev/de](https://schnuecks.dev/de/)**
 
 Ich entwickle mit einem KI-Assistenten an meiner Seite. Er schreibt einen guten Teil von Code,
@@ -18,12 +19,12 @@ Tests und Doku, aber was gebaut wird, wie es sich verhält und was am Ende verö
 entscheide ich. Jedes Release läuft vorher eine Weile auf meiner eigenen Hardware.
 
 Wichtiger als jede Funktion ist mir dabei die Sicherheit: Wenn sich etwas nicht sicher umsetzen
-lässt, baue ich es lieber gar nicht. Deshalb durchläuft jedes Projekt bei jeder Änderung
-seine Tests, einen Container-Scan (Trivy) und Dependabot; die Web-Apps werden zusätzlich mit
-OWASP ZAP gescannt. Vor der Veröffentlichung bekommt jedes Projekt einen Sicherheits-Review:
-Funde werden mit einem Test nachgestellt, behoben und danach erneut geprüft – nachzulesen in den
-Changelogs. Etwas gefunden? Jedes Repository hat eine Sicherheitsrichtlinie, um es vertraulich
-zu melden.
+lässt, baue ich es lieber gar nicht. Deshalb durchläuft jedes Projekt bei jeder Änderung seine
+Tests und Dependabot; Docker-Projekte erhalten zusätzlich Container-Scans (Trivy) und Web-Apps
+werden mit OWASP ZAP geprüft. Vor der Veröffentlichung bekommt jedes Projekt einen
+Sicherheits-Review: Funde werden mit einem Test nachgestellt, behoben und danach erneut geprüft –
+nachzulesen in den Changelogs. Etwas gefunden? Jedes Repository hat eine Sicherheitsrichtlinie, um
+es vertraulich zu melden.
 
 Wenn dir meine Projekte helfen, kannst du mir gern auf Ko-fi einen Kaffee ausgeben ☕
 
@@ -40,10 +41,12 @@ Bambu Studio, OrcaSlicer, PrusaSlicer, Cura und anderen und zeigt sie so übersi
 Slicer: Platten mit Vorschau, Druckzeit, Filament, Kosten und eine 3D-Vorschau der echten
 Druckbahnen.
 
-- Direktimport von **Bambu-Lab-**, **Prusa-** (PrusaLink), **Klipper-** (Moonraker) und **OctoPrint-**Druckern
-- **Druckverlauf** mit Statistik, Notizen je Druck und eigenen Fotos vom fertigen Druck
-- Benutzerkonten mit Rollen, Passkeys, Single Sign-on, tägliche Sicherungen, sechs Sprachen, helles und dunkles Design
-- Läuft als ein einziger Docker-Container auf PC, NAS oder Raspberry Pi
+- **Direktimport:** holt Drucke direkt von Bambu Lab, Prusa (PrusaLink), Klipper (Moonraker) und OctoPrint
+- **3D-Vorschau & Verlauf:** echte Druckbahnen auch live beim laufenden Druck, dazu Statistik, Notizen und eigene Fotos
+- **Sicher & mehrsprachig:** Benutzerkonten mit Rollen, Passkeys, Single Sign-on, tägliche Sicherungen, sechs Sprachen, hell und dunkel
+- **Schnell gestartet:** ein einzelner Docker-Container für PC, NAS oder Raspberry Pi
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/plateshelf/)
 
 <p>
   <a href="https://github.com/Schnuecks/plateshelf"><img src="assets/plateshelf-overview.png" width="49%" alt="PlateShelf-Übersicht aller Projekte"></a>
@@ -59,10 +62,12 @@ liest den OpenPrintTag (NFC-V), wiegt das verbleibende Filament und schreibt den
 direkt auf den Tag zurück. Die Daten bleiben auf der Spule selbst; Spoolman lässt sich optional
 anbinden.
 
-- **Vier steckbare M5Stack-Grove-Module** (`C124`, `U177`, `U216`, `U006`), fünf supportfreie Druckteile, vier M3-Schrauben, kein Löten
-- **5-kg-Waage mit 2-Punkt-Kalibrierung** und vollständiger OpenPrintTag-Schreiber für eigene Spulen
-- **Browser-Flash per USB** (Improv Serial) und 1-Klick-WLAN-OTA-Updates mit SHA-256-Prüfung und Bestätigung per Taste
-- **Rust/WASM-Weboberfläche** in sechs Sprachen, läuft komplett ohne eigenen Server. Mehr auf [schnuecks.dev](https://schnuecks.dev/de/filagram/)
+- **Ohne Löten gebaut:** vier steckbare M5Stack-Grove-Module (`C124`, `U177`, `U216`, `U006`), fünf supportfreie Druckteile und vier M3-Schrauben
+- **Wiegen & schreiben:** 5-kg-Waage mit 2-Punkt-Kalibrierung und vollständiger OpenPrintTag-Schreiber für eigene Spulen
+- **Browser-Setup & OTA:** per USB im Browser flashen (Improv Serial) und spätere Updates per Klick über WLAN mit SHA-256-Prüfung und Tastenbestätigung laden
+- **Eigenständig nutzbar:** Rust/WASM-Weboberfläche in sechs Sprachen direkt auf dem ESP32-S3, Spoolman optional
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/filagram/)
 
 <p>
   <a href="https://github.com/Schnuecks/filagram"><img src="assets/filagram-banner.png" width="49%" alt="Filagram zeigt 612 g verbleibendes PLA-Filament auf einer Spule mit OpenPrintTag"></a>
@@ -78,10 +83,12 @@ kaputtzumachen: Das neue Gerät übernimmt Entity-IDs, Einstellungen und Verlauf
 Automationen, Dashboards und das Energie-Dashboard laufen einfach weiter – zum Beispiel beim
 Umzug von Sensoren von Zigbee auf Thread/Matter.
 
-- **Entitäten nach Typ und Einheit gepaart**, mit Vorschau jeder Änderung und Rückgängig mit einem Klick
-- **Verlauf und Langzeitstatistik** laufen weiter, Zählerstände ohne Sprung im Energie-Dashboard
-- **Verweise mitgezogen**: Geräte-Trigger, Dashboards, Gruppen und andere Helfer; YAML-Dateien werden nur gemeldet
-- Tauscht sogar, wenn das alte Gerät schon in der App des Herstellers gelöscht wurde; Installation über HACS
+- **Kluge Zuordnung:** Entitäten nach Typ und Einheit gepaart, mit Vorschau jeder Änderung und Rückgängig mit einem Klick
+- **Durchgehender Verlauf:** Verlauf, Langzeitstatistik und Zählerstände im Energie-Dashboard laufen ohne Sprung weiter
+- **Verweise mitgezogen:** Geräte-Trigger, Dashboards, Gruppen und andere Helfer werden umgeschrieben; YAML-Dateien werden gemeldet
+- **Einfache Einrichtung:** tauscht sogar, wenn das alte Gerät schon in der Hersteller-App gelöscht wurde; Installation über HACS
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/nine-lives/)
 
 <p>
   <a href="https://github.com/Schnuecks/ha-nine-lives"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nine-lives-pairs-dark.png"><img src="assets/nine-lives-pairs.png" width="49%" alt="Nine Lives ordnet die Entitäten des alten und neuen Geräts einander zu"></picture></a>
@@ -96,10 +103,12 @@ Umzug von Sensoren von Zigbee auf Thread/Matter.
 Skripte, Szenen, Helfer und Templates bis zu den Integrationen dahinter und zeigt, was ohne
 Internet weiterläuft – und was du gegen den Rest tun kannst.
 
-- **Jede Automation eingeordnet**: läuft weiter, verliert ihre Benachrichtigungen oder fällt aus, jeweils mit kurzer Begründung
-- **Vorschläge, die zu deinem Setup passen**, mit Link direkt zur passenden Einstellung
-- Prüft den **Sprachassistenten** und vergleicht die Einschätzung mit **echten Ausfällen**
-- Liest nur und ändert nichts; in der HACS-Standardliste. Mehr auf [schnuecks.dev](https://schnuecks.dev/de/unclouded/)
+- **Jede Automation eingeordnet:** läuft weiter, verliert ihre Benachrichtigungen oder fällt aus, jeweils mit kurzer Begründung
+- **Passende Vorschläge:** konkrete Empfehlungen für dein Setup mit Link direkt zur passenden Einstellung
+- **Sprachassistent & Praxischeck:** prüft den Sprachassistenten und vergleicht die Einschätzung mit echten Ausfällen
+- **Nur lesend:** ändert nichts an deinem Setup; verfügbar in der HACS-Standardliste
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/unclouded/)
 
 <p>
   <a href="https://github.com/Schnuecks/ha-unclouded"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unclouded-overview-dark.png"><img src="assets/unclouded-overview.png" width="64%" alt="Unclouded zeigt, wie viele Automationen ohne Internet weiterlaufen, und was du tun kannst"></picture></a>
@@ -113,10 +122,12 @@ Internet weiterläuft – und was du gegen den Rest tun kannst.
 und Endgeräte deines Thread-Netzes als lebendigen 3D-Graphen mit Verbindungsqualität, Signalstärke
 und Datenfluss – und sagt dir verständlich, was nicht stimmt und was du dagegen tun kannst.
 
-- **Live-3D-Netz** in Ebenen, Explosionsansicht, Fokusmodus und Was-wäre-wenn-Simulation
-- **Diagnose mit Gesundheitswert**, 24-Stunden-Verlauf, Vorher-nachher-Vergleich und Kanalspektrum
-- **Geräte und Controller (Fabrics) verwalten**, neue Geräte per Code oder QR-Scan koppeln, Gerätetausch automatisch erkannt
-- **Home Assistant** (Namen, Räume, MQTT-Discovery) und Benachrichtigungen per Pushover, ntfy oder Webhook. Mehr auf [schnuecks.dev](https://schnuecks.dev/de/threadflow/)
+- **Live-3D-Netz:** Ansicht in Ebenen, Explosionsansicht, Fokusmodus und Was-wäre-wenn-Simulation
+- **Diagnose & Verlauf:** Gesundheitswert, 24-Stunden-Verlauf, Vorher-nachher-Vergleich und Kanalspektrum
+- **Geräte & Fabrics:** Geräte und Controller verwalten, per Code oder QR-Scan koppeln, Gerätetausch automatisch erkannt
+- **Home Assistant & Meldungen:** Namen, Räume und MQTT-Discovery für Home Assistant sowie Alarme per Pushover, ntfy oder Webhook
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/threadflow/)
 
 <p>
   <a href="https://github.com/Schnuecks/threadflow"><img src="assets/threadflow-mesh.png" width="49%" alt="ThreadFlow zeigt ein Thread-Netz in 3D"></a>
@@ -132,10 +143,12 @@ SMTP-TLS-Berichte deiner Domains aus einem Postfach und erklärt sie: wer in dei
 E-Mails versendet hat, ob sie echt waren und wie die empfangenden Server damit verfahren sind –
 statt XML und Fehlercodes.
 
-- **Jeder Berichtseintrag erklärt**, Absender eingeordnet als eigene Server, beauftragte Dienste, Weiterleitungen oder Unbekannte, mit Reverse-DNS und Netz
-- **DNS-Prüfung** für DMARC, SPF, DKIM, MTA-STS und TLS-RPT und eine Empfehlung, wann die Richtlinie strenger werden kann
-- **Benachrichtigungen** per Pushover, ntfy, Webhook oder E-Mail, dazu eine Wochenübersicht
-- Passkeys, Single Sign-on, sechs Sprachen; ein Container, eine SQLite-Datei. Mehr auf [schnuecks.dev](https://schnuecks.dev/de/mailreports/)
+- **Klartext statt XML:** jeder Berichtseintrag erklärt, Absender als eigene Server, Dienste, Weiterleitungen oder Unbekannte eingeordnet
+- **DNS-Prüfung:** prüft DMARC, SPF, DKIM, MTA-STS und TLS-RPT und empfiehlt, wann die Richtlinie strenger werden kann
+- **Benachrichtigungen:** Meldungen per Pushover, ntfy, Webhook oder E-Mail sowie eine Wochenübersicht
+- **Schlank & sicher:** Passkeys, Single Sign-on, sechs Sprachen; ein Docker-Container, eine SQLite-Datei
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/mailreports/)
 
 <p>
   <a href="https://github.com/Schnuecks/mailreports"><img src="assets/mailreports-overview.png" width="49%" alt="mailreports-Übersicht mit der DMARC-Bestehensquote zweier Domains"></a>
@@ -150,11 +163,12 @@ statt XML und Fehlercodes.
 MakerWorld, Printables, Cults3D, Thingiverse oder MyMiniFactory und verlinkt direkt auf dessen
 Seite – für die Abende, an denen du etwas drucken willst, aber nicht weißt, was.
 
-- **Glücksrad** in den Farben der Plattformen: für eine zufällige Plattform drehen oder direkt auf einer würfeln
-- **Spezialfelder:** Jackpot, Joker, Niete und druckbare Modelle der NASA, abschaltbar
-- **Vorschaubild, Titel und Ersteller**, Filter für kostenlose Modelle und gegen NSFW-Inhalte
-- **Keine Datenbank, keine Anmeldung, kein Tracking**, sechs Sprachen, helles und dunkles Design
-- Ein kleiner Container ohne Abhängigkeiten außer der Python-Standardbibliothek
+- **Glücksrad & Direktwurf:** Rad in den Farben der Plattformen für eine zufällige Plattform oder direkt auf einer würfeln
+- **Spezialfelder:** Jackpot, Joker, Niete und druckbare Modelle der NASA, jeweils abschaltbar
+- **Vorschau & Filter:** Vorschaubild, Titel und Ersteller sowie Filter für kostenlose Modelle und gegen NSFW-Inhalte
+- **Minimalistisch:** keine Datenbank, keine Anmeldung, kein Tracking; sechs Sprachen, hell und dunkel, ein kleiner Python-Container ohne externe Abhängigkeiten
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/print-roulette/)
 
 <p>
   <a href="https://github.com/Schnuecks/print-roulette"><img src="assets/print-roulette-desktop.png" width="64%" alt="Print Roulette mit Glücksrad, Ergebnis und Verlauf"></a>
@@ -175,20 +189,23 @@ Seite – für die Abende, an denen du etwas drucken willst, aber nicht weißt, 
 `Host()`-Regel, und eine Minute später löst sein Name im ganzen Netz auf; entfernst du ihn,
 verschwindet auch der Eintrag.
 
-- **A-, AAAA- oder CNAME-Einträge**, für einen oder mehrere Pi-holes gleichzeitig
-- **Sicher gebaut:** löscht nur Einträge, die es selbst angelegt hat, verzögertes Löschen, Probelauf-Modus
-- Domainfilter, ruhige Logs und ein kleiner Container ohne Root-Rechte für amd64 und arm64
+- **Flexible Einträge:** verwaltet A-, AAAA- oder CNAME-Einträge für einen oder mehrere Pi-holes gleichzeitig
+- **Sicher gebaut:** löscht nur selbst angelegte Einträge, mit verzögertem Löschen und Probelauf-Modus
+- **Gezielte Steuerung:** Domainfilter und ruhige Logs ohne unnötiges Rauschen
+- **Schlanker Container:** läuft ohne Root-Rechte für amd64 und arm64
+
+Mehr auf [schnuecks.dev](https://schnuecks.dev/de/traefik-pihole-sync/)
 
 ---
 
 </details>
 
-3D printing enthusiast and homelab tinkerer from Germany. I build small self-hosted tools
-for my own setup and share them when they might be useful to others too.
+3D printing enthusiast and homelab tinkerer from Germany. I build small self-hosted tools and
+open-source projects for my own setup and share them when they might be useful to others too.
 
 - 🖨️ **3D printing** on a Bambu Lab P2S and a Prusa Mini+
-- 🏠 **Homelab & self-hosting**: my own services at home, running in Docker
-- 🐍 Mostly **Python** and **Rust**, with a bit of Shell
+- 🏠 **Homelab, Home Assistant & ESP32**: my own services in Docker, HA integrations and small hardware projects
+- 🐍 Mostly **Python**, **Rust** and **TypeScript**, with a bit of Shell
 - 🌐 All my projects at a glance: **[schnuecks.dev](https://schnuecks.dev)**
 
 I build my projects with an AI assistant by my side. It writes a good share of the code, tests
@@ -196,8 +213,8 @@ and docs, but what gets built, how it behaves and what finally gets released is 
 Every release runs on my own hardware for a while first.
 
 Security matters more to me than any feature: if something can't be done securely, I'd rather
-not build it at all. That's why every project runs its test suite, a container
-scan (Trivy) and Dependabot on each change; the web apps are also scanned with OWASP ZAP.
+not build it at all. That's why every project runs its test suite and Dependabot on each change;
+Docker projects also run container scans (Trivy), and web apps are scanned with OWASP ZAP.
 Before going public, each project gets a security review: findings are reproduced with a test,
 fixed, and the fix is checked again – you can follow it in the changelogs. Found something?
 Every repository has a security policy for reporting it privately.
@@ -216,10 +233,12 @@ If my projects are useful to you, you can buy me a coffee ☕ on Ko-fi
 OrcaSlicer, PrusaSlicer, Cura and others and shows them as clearly as your slicer does:
 plates with previews, print time, filament, costs and a 3D preview of the actual toolpaths.
 
-- Direct import from **Bambu Lab**, **Prusa** (PrusaLink), **Klipper** (Moonraker) and **OctoPrint** printers
-- **Print history** with statistics, notes per print and your own photos of the result
-- User accounts with roles, passkeys, single sign-on, daily backups, six languages, light and dark theme
-- Runs as a single Docker container on a PC, NAS or Raspberry Pi
+- **Direct import:** fetches prints straight from Bambu Lab, Prusa (PrusaLink), Klipper (Moonraker) and OctoPrint printers
+- **3D preview & history:** actual toolpaths including live progress while printing, plus statistics, notes and your own photos
+- **Secure & multilingual:** user accounts with roles, passkeys, single sign-on, daily backups, six languages, light and dark theme
+- **Quick to run:** a single Docker container for PC, NAS or Raspberry Pi
+
+More at [schnuecks.dev](https://schnuecks.dev/plateshelf/)
 
 <p>
   <a href="https://github.com/Schnuecks/plateshelf"><img src="assets/plateshelf-overview.png" width="49%" alt="PlateShelf overview of all projects"></a>
@@ -235,10 +254,12 @@ station: Filagram reads its OpenPrintTag (NFC-V) tag, weighs how much filament i
 the updated amount straight back to the tag. Everything lives on the spool itself; Spoolman can be
 connected optionally.
 
-- **Four plug-in M5Stack Grove modules** (`C124`, `U177`, `U216`, `U006`), five support-free printed parts, four M3 screws, no soldering
-- **5 kg scale with 2-point calibration** and full OpenPrintTag writer for your own spools
-- **Browser flashing via USB** (Improv Serial) and one-click Wi-Fi OTA updates with SHA-256 verification and physical button confirmation
-- **Rust/WASM web UI** in six languages, works completely standalone without a server. More at [schnuecks.dev](https://schnuecks.dev/filagram/)
+- **Built without soldering:** four plug-in M5Stack Grove modules (`C124`, `U177`, `U216`, `U006`), five support-free printed parts and four M3 screws
+- **Weigh & write:** 5 kg scale with 2-point calibration and full OpenPrintTag writer for your own spools
+- **Browser setup & OTA:** flash over USB in the browser (Improv Serial) and pull later Wi-Fi updates on click with SHA-256 verification and physical button confirmation
+- **Works standalone:** Rust/WASM web UI in six languages right on the ESP32-S3, Spoolman optional
+
+More at [schnuecks.dev](https://schnuecks.dev/filagram/)
 
 <p>
   <a href="https://github.com/Schnuecks/filagram"><img src="assets/filagram-banner.png" width="49%" alt="Filagram showing 612 g of remaining PLA filament on an OpenPrintTag spool"></a>
@@ -254,10 +275,12 @@ anything: the new device takes over the entity IDs, settings and history of the 
 automations, dashboards and the energy dashboard simply keep working – for example when moving
 sensors from Zigbee to Thread/Matter.
 
-- **Entities paired by type and unit**, with a preview of every change and one-click undo
-- **History and long-term statistics** continue, meter sums without a jump in the energy dashboard
-- **References taken along**: device triggers, dashboards, groups and other helpers; YAML files are only reported
-- Swaps even when the old device was already deleted in the manufacturer's app; installed via HACS
+- **Smart pairing:** entities paired by type and unit, with a preview of every change and one-click undo
+- **Continuous history:** history, long-term statistics and energy dashboard meters continue without a jump
+- **References taken along:** device triggers, dashboards, groups and other helpers are rewritten; YAML files are reported
+- **Easy setup:** swaps even when the old device was already deleted in the manufacturer's app; installed via HACS
+
+More at [schnuecks.dev](https://schnuecks.dev/nine-lives/)
 
 <p>
   <a href="https://github.com/Schnuecks/ha-nine-lives"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nine-lives-pairs-dark.png"><img src="assets/nine-lives-pairs.png" width="49%" alt="Nine Lives pairing the entities of the old and the new device"></picture></a>
@@ -272,10 +295,12 @@ sensors from Zigbee to Thread/Matter.
 automation through scripts, scenes, helpers and templates down to the integrations behind it,
 and shows what keeps running when the internet is gone – and what you can do about the rest.
 
-- **Every automation sorted**: keeps working, loses its notifications, or stops, each with a short reason
-- **Suggestions that fit your setup**, with a link straight to the right setting
-- Checks the **voice assistant** and compares the estimate with **real outages**
-- Only reads, never changes anything; in the HACS default list. More at [schnuecks.dev](https://schnuecks.dev/unclouded/)
+- **Every automation sorted:** keeps working, loses its notifications, or stops, each with a short reason
+- **Actionable suggestions:** recommendations that fit your setup, with a link straight to the right setting
+- **Voice & real-world checks:** checks the voice assistant and compares the estimate with real outages
+- **Read-only:** never changes anything in your setup; available in the HACS default list
+
+More at [schnuecks.dev](https://schnuecks.dev/unclouded/)
 
 <p>
   <a href="https://github.com/Schnuecks/ha-unclouded"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unclouded-overview-dark.png"><img src="assets/unclouded-overview.png" width="64%" alt="Unclouded showing how many automations keep working without the internet, and what you can do"></picture></a>
@@ -289,10 +314,12 @@ and shows what keeps running when the internet is gone – and what you can do a
 router and end device of your Thread mesh as a live 3D graph with link quality, signal strength
 and data flow – and tells you in plain language what is wrong and what to do about it.
 
-- **Live 3D mesh** in layers, explode view, focus mode and what-if failure simulation
-- **Diagnosis with health score**, 24-hour history, before/after comparisons and channel spectrum
-- **Manage devices and controllers (fabrics)**, pair via setup code or QR scan, automatic device swap recognition
-- **Home Assistant** (names, rooms, MQTT discovery) and notifications via Pushover, ntfy or webhook. More at [schnuecks.dev](https://schnuecks.dev/threadflow/)
+- **Live 3D mesh:** layer view, explode view, focus mode and what-if failure simulation
+- **Diagnosis & history:** health score, 24-hour history, before/after comparisons and channel spectrum
+- **Devices & fabrics:** manage devices and controllers, pair via setup code or QR scan, automatic device swap recognition
+- **Home Assistant & alerts:** names, rooms and MQTT discovery for Home Assistant plus notifications via Pushover, ntfy or webhook
+
+More at [schnuecks.dev](https://schnuecks.dev/threadflow/)
 
 <p>
   <a href="https://github.com/Schnuecks/threadflow"><img src="assets/threadflow-mesh.png" width="49%" alt="ThreadFlow showing a Thread mesh in 3D"></a>
@@ -308,10 +335,12 @@ reports for your domains from a mailbox and explains them: who sent email in you
 whether it was genuine and what the receiving servers did with it – instead of XML and
 result codes.
 
-- **Every report record explained**, senders classified as your own servers, services, forwarders or unknown, with reverse DNS and network
-- **DNS check** for DMARC, SPF, DKIM, MTA-STS and TLS-RPT, and a recommendation when the policy can be tightened
-- **Notifications** via Pushover, ntfy, webhook or email, plus a weekly summary
-- Passkeys, single sign-on, six languages; one container, one SQLite file. More at [schnuecks.dev](https://schnuecks.dev/mailreports/)
+- **Plain language instead of XML:** every report record explained, senders classified as your own servers, services, forwarders or unknown
+- **DNS check:** checks DMARC, SPF, DKIM, MTA-STS and TLS-RPT and recommends when the policy can be tightened
+- **Notifications:** alerts via Pushover, ntfy, webhook or email, plus a weekly summary
+- **Lean & secure:** passkeys, single sign-on, six languages; one Docker container, one SQLite file
+
+More at [schnuecks.dev](https://schnuecks.dev/mailreports/)
 
 <p>
   <a href="https://github.com/Schnuecks/mailreports"><img src="assets/mailreports-overview.png" width="49%" alt="mailreports overview with the DMARC pass rate of two domains"></a>
@@ -326,11 +355,12 @@ result codes.
 MakerWorld, Printables, Cults3D, Thingiverse or MyMiniFactory and links straight to its page, for the
 evenings when you want to print something but don't know what.
 
-- **Prize wheel** in the platform colours: spin for a random platform or roll on one directly
-- **Special fields:** jackpot, joker, blank and printable models from NASA, can be switched off
-- **Preview image, title and creator**, filters for free models and for hiding NSFW content
-- **No database, no login, no tracking**, six languages, light and dark mode
-- A small container with no dependencies beyond the Python standard library
+- **Prize wheel & direct roll:** wheel in the platform colours for a random platform, or roll on one directly
+- **Special fields:** jackpot, joker, blank and printable models from NASA, each optional
+- **Preview & filters:** preview image, title and creator, plus filters for free models and hiding NSFW content
+- **Minimalist:** no database, no login, no tracking; six languages, light and dark mode, a tiny Python container with no external dependencies
+
+More at [schnuecks.dev](https://schnuecks.dev/print-roulette/)
 
 <p>
   <a href="https://github.com/Schnuecks/print-roulette"><img src="assets/print-roulette-desktop.png" width="64%" alt="Print Roulette with the prize wheel, a result and the history"></a>
@@ -351,6 +381,9 @@ evenings when you want to print something but don't know what.
 rule and its name resolves on your network a minute later; remove it and the record goes
 away again.
 
-- **A, AAAA or CNAME records**, for one or several Pi-holes at once
-- **Safe by design:** only deletes records it created itself, delayed deletion, dry-run mode
-- Domain filter, quiet logs and a small non-root container for amd64 and arm64
+- **Flexible records:** manages A, AAAA or CNAME records for one or several Pi-holes at once
+- **Safe by design:** only deletes records it created itself, with delayed deletion and dry-run mode
+- **Clean control:** domain filter and quiet logs without unnecessary noise
+- **Slim container:** runs non-root for amd64 and arm64
+
+More at [schnuecks.dev](https://schnuecks.dev/traefik-pihole-sync/)

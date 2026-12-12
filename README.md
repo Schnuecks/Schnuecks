@@ -52,6 +52,25 @@ Druckbahnen.
 
 ---
 
+### <img src="assets/filagram-logo.svg" width="28" align="top" alt=""> [Filagram](https://github.com/Schnuecks/filagram) <img src="https://img.shields.io/badge/stabil-2E7D32" alt="stabil">
+
+**Eine NFC-Spulenstation für OpenPrintTag – mit Waage, ohne Löten.** Spule auflegen: Filagram
+liest den OpenPrintTag (NFC-V), wiegt das verbleibende Filament und schreibt den aktuellen Bestand
+direkt auf den Tag zurück. Die Daten bleiben auf der Spule selbst; Spoolman lässt sich optional
+anbinden.
+
+- **Vier steckbare M5Stack-Grove-Module** (`C124`, `U177`, `U216`, `U006`), fünf supportfreie Druckteile, vier M3-Schrauben, kein Löten
+- **5-kg-Waage mit 2-Punkt-Kalibrierung** und vollständiger OpenPrintTag-Schreiber für eigene Spulen
+- **Browser-Flash per USB** (Improv Serial) und 1-Klick-WLAN-OTA-Updates mit SHA-256-Prüfung und Bestätigung per Taste
+- **Rust/WASM-Weboberfläche** in sechs Sprachen, läuft komplett ohne eigenen Server. Mehr auf [schnuecks.dev](https://schnuecks.dev/de/filagram/)
+
+<p>
+  <a href="https://github.com/Schnuecks/filagram"><img src="assets/filagram-banner.png" width="49%" alt="Filagram zeigt 612 g verbleibendes PLA-Filament auf einer Spule mit OpenPrintTag"></a>
+  <a href="https://github.com/Schnuecks/filagram"><img src="assets/filagram-station.png" width="49%" alt="Zusammengebaute Filagram-Station mit Wiegeplatte, Zentrierkegel und Konsole"></a>
+</p>
+
+---
+
 ### <img src="assets/nine-lives-logo.svg" width="28" align="top" alt=""> [Nine Lives](https://github.com/Schnuecks/ha-nine-lives) <img src="https://img.shields.io/badge/stabil-2E7D32" alt="stabil">
 
 **Einem Gerät in Home Assistant ein neues Leben geben.** Nine Lives ersetzt ein Gerät, ohne etwas
@@ -205,6 +224,25 @@ plates with previews, print time, filament, costs and a 3D preview of the actual
 <p>
   <a href="https://github.com/Schnuecks/plateshelf"><img src="assets/plateshelf-overview.png" width="49%" alt="PlateShelf overview of all projects"></a>
   <a href="https://github.com/Schnuecks/plateshelf"><img src="assets/plateshelf-preview.png" width="49%" alt="PlateShelf 3D preview of the toolpaths"></a>
+</p>
+
+---
+
+### <img src="assets/filagram-logo.svg" width="28" align="top" alt=""> [Filagram](https://github.com/Schnuecks/filagram) <img src="https://img.shields.io/badge/stable-2E7D32" alt="stable">
+
+**An NFC spool station for OpenPrintTag – with scale, no soldering.** Put a filament spool on the
+station: Filagram reads its OpenPrintTag (NFC-V) tag, weighs how much filament is left and writes
+the updated amount straight back to the tag. Everything lives on the spool itself; Spoolman can be
+connected optionally.
+
+- **Four plug-in M5Stack Grove modules** (`C124`, `U177`, `U216`, `U006`), five support-free printed parts, four M3 screws, no soldering
+- **5 kg scale with 2-point calibration** and full OpenPrintTag writer for your own spools
+- **Browser flashing via USB** (Improv Serial) and one-click Wi-Fi OTA updates with SHA-256 verification and physical button confirmation
+- **Rust/WASM web UI** in six languages, works completely standalone without a server. More at [schnuecks.dev](https://schnuecks.dev/filagram/)
+
+<p>
+  <a href="https://github.com/Schnuecks/filagram"><img src="assets/filagram-banner.png" width="49%" alt="Filagram showing 612 g of remaining PLA filament on an OpenPrintTag spool"></a>
+  <a href="https://github.com/Schnuecks/filagram"><img src="assets/filagram-station.png" width="49%" alt="Assembled Filagram station with weighing plate, centring cone and rear console"></a>
 </p>
 
 ---
